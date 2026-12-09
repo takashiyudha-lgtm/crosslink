@@ -1,5 +1,19 @@
 {
   "apps": [
+  {
+  "package_id": "com.banadev.wallpaper.cutekitten",
+  "name": "Cute Kitten 3D: Cat Breeder",
+  "tagline": "Adopt, dress up & breed 70+ cute 3D cats offline",
+  "icon_url": "https://github.com/takashiyudha-lgtm/crosslink/blob/1ad5de995e8cc931e22616e54948e28a0ea06396/AppIcon_Source.png",
+  "store_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.cutekitten"
+  },
+  {
+  "package_id": "com.banadev.mmachicken.sim",
+  "name": "MMA Chicken: Fight Tycoon",
+  "tagline": "Train & evolve your champion MMA rooster offline",
+  "icon_url": "https://github.com/takashiyudha-lgtm/crosslink/blob/208eb5b9954aa9219594b8a6a36974078f0ced1e/rooster_stage4_legend.png.jpg",
+  "store_url": "https://play.google.com/store/apps/details?id=com.banadev.mmachicken.sim"
+    },
     {
       "package_id": "com.banadev.prism.drift",
       "name": "Color Cargo Jam: Truck Sort",
