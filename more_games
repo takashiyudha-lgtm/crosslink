@@ -1,74 +1,88 @@
 {
   "apps": [
-  {
-  "package_id": "com.banadev.wallpaper.cutekitten",
-  "name": "Cute Kitten 3D: Cat Breeder",
-  "tagline": "Adopt, dress up & breed 70+ cute 3D cats offline",
-  "icon_url": "https://github.com/takashiyudha-lgtm/crosslink/blob/1ad5de995e8cc931e22616e54948e28a0ea06396/AppIcon_Source.png",
-  "store_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.cutekitten"
-  },
-  {
-  "package_id": "com.banadev.mmachicken.sim",
-  "name": "MMA Chicken: Fight Tycoon",
-  "tagline": "Train & evolve your champion MMA rooster offline",
-  "icon_url": "https://github.com/takashiyudha-lgtm/crosslink/blob/208eb5b9954aa9219594b8a6a36974078f0ced1e/rooster_stage4_legend.png.jpg",
-  "store_url": "https://play.google.com/store/apps/details?id=com.banadev.mmachicken.sim"
+    {
+      "package_id": "com.banadev.wallpaper.underwater",
+      "name": "Robot Vacuum Home Setup Hint",
+      "tagline": "Smart robot vacuum mapping, zones & troubleshooting tips!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.wallpaper.underwater.jpg",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.underwater"
+    },
+    {
+      "package_id": "com.banadev.amber.orbit",
+      "name": "MintScope: Coin Value & ID",
+      "tagline": "Scan rare coins & check collector value offline!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.amber.orbit.jpg",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.amber.orbit"
+    },
+    {
+      "package_id": "com.banadev.tiktok.neoncraft",
+      "name": "OBD2 Car Code Guide & Fix Hint",
+      "tagline": "Offline check engine DTC lookup & repair cost guide!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.tiktok.neoncraft.jpg",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft"
+    },
+    {
+      "package_id": "com.banadev.brokenscreen",
+      "name": "Block Smash: Neon Puzzle",
+      "tagline": "Relaxing offline neon block puzzle & combo clears!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/promo_block_smash.jpg",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.brokenscreen"
+    },
+    {
+      "package_id": "com.banadev.restoreflip3d",
+      "name": "Restore & Flip: Pawn Shop 3D",
+      "tagline": "Wash, polish rusty antiques & win 3D auctions offline!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/icon_restore_flip.png",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.restoreflip3d"
+    },
+    {
+      "package_id": "com.banadev.wallpaper.cutekitten",
+      "name": "Cute Kitten 3D: Cat Breeder",
+      "tagline": "Adopt, dress up & breed 70+ cute 3D cats offline!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/AppIcon_Source.png",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.cutekitten"
+    },
+    {
+      "package_id": "com.banadev.mmachicken.sim",
+      "name": "MMA Chicken: Fight Tycoon",
+      "tagline": "Train & evolve your champion MMA rooster offline!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/rooster_stage4_legend.png.jpg",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.mmachicken.sim"
     },
     {
       "package_id": "com.banadev.prism.drift",
       "name": "Color Cargo Jam: Truck Sort",
-      "tagline": "3D Offline Color Cargo Truck Sorting Puzzle",
-      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/icon.jpg",
+      "tagline": "100 offline color pickup truck sorting puzzles!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.prism.drift.jpg",
       "store_url": "https://play.google.com/store/apps/details?id=com.banadev.prism.drift"
     },
     {
       "package_id": "com.banadev.velvet.spark",
       "name": "Brain Twist: Tricky Riddles",
-      "tagline": "100 Interactive Offline Brain Teaser Riddles",
-      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/icon.jpg",
+      "tagline": "100 funny offline brain teaser riddles & IQ meter!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.velvet.spark.jpg",
       "store_url": "https://play.google.com/store/apps/details?id=com.banadev.velvet.spark"
-    },
-    {
-      "package_id": "com.banadev.wallpaper.forest",
-      "name": "Ultimate Football 2026 Offline",
-      "tagline": "Offline 3D Stadium Soccer & League",
-      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/icon.jpg",
-      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.forest"
-    },
-    {
-      "package_id": "com.banadev.nobita.one",
-      "name": "Ninja Action: Ultimate Heroes",
-      "tagline": "Offline 3D Shinobi Fighting Action",
-      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/icon.jpg",
-      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.nobita.one"
-    },
-    {
-      "package_id": "com.banadev.restoreflip3d",
-      "name": "Restore & Flip: Pawn Shop 3D",
-      "tagline": "Wash, polish rusty antiques & win 3D auctions offline",
-      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/icon_restore_flip.png",
-      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.restoreflip3d"
-    },
-    {
-      "package_id": "com.banadev.brokenscreen",
-      "name": "Block Smash: Neon Puzzle",
-      "tagline": "Addictive 8x8 Offline Neon Puzzle",
-      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/promo_block_smash.jpg",
-      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.brokenscreen"
     },
     {
       "package_id": "com.banadev.studio.docflow",
       "name": "DocFlow: PDF & Receipt Scanner",
-      "tagline": "Fast Mobile Document Scanner",
-      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/icon.jpg",
+      "tagline": "Clean mobile PDF document & receipt scanner offline!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.studio.docflow.jpg",
       "store_url": "https://play.google.com/store/apps/details?id=com.banadev.studio.docflow"
     },
     {
       "package_id": "com.banadev.nobione",
-      "name": "Smart EMI & Loan Calculator",
-      "tagline": "Monthly Loan & Mortgage Planner",
-      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/icon.jpg",
+      "name": "Obsidian 4K AMOLED Wallpapers",
+      "tagline": "Sleek dark 4K AMOLED & 3D parallax wallpapers offline!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.nobione.jpg",
       "store_url": "https://play.google.com/store/apps/details?id=com.banadev.nobione"
+    },
+    {
+      "package_id": "com.banadev.wallpaper.forest",
+      "name": "Ultimate Football 2026",
+      "tagline": "Fast offline stadium football league & knockout cups!",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.wallpaper.forest.jpg",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.forest"
     }
   ]
 }
